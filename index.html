@@ -21,15 +21,15 @@
 <link rel="preload" as="fetch" crossorigin href="./lights.bin" media="(pointer:fine) and (min-width:600px) and (min-height:600px)">
 <link rel="preload" as="fetch" crossorigin href="./lights-s.bin" media="(pointer:coarse),(max-width:599px),(max-height:599px)">
 <noscript><link rel="stylesheet" href="./noscript.css"></noscript>
-  <script type="module" crossorigin src="./assets/index-Lm4UkOp9.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Da-4fNum.css">
+  <script type="module" crossorigin src="./assets/index-CeBbTCBK.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DWynkKFD.css">
 </head>
 <body>
 
 <header class="bar">
   <a class="mark" href="#top" aria-label="Off the Record ’27, back to top"><img src="./title.svg" width="985" height="387" alt=""></a>
   <p class="count" role="timer" hidden><span><b data-d></b>days</span><span><b data-h></b>hrs</span><span><b data-m></b>min</span><span class="sec"><b data-s></b>sec</span></p>
-  <a class="buy" data-passes href="https://www.fatsoma.com/" target="_blank" rel="noopener">Get passes</a>
+  <a class="buy" data-passes href="https://www.tickettailor.com/" target="_blank" rel="noopener">Get passes</a>
 </header>
 
 <main id="top">
@@ -42,21 +42,21 @@
         <div class="facts">
           <p class="what">Canadian Law Night</p>
           <p class="about">The club night for law students</p>
-          <p class="who">Leicester CLS × Birmingham CDLS</p>
-          <a class="buy big" data-passes href="https://www.fatsoma.com/" target="_blank" rel="noopener">Get passes</a>
+          <p class="who">Leicester CLS × Birmingham CDNS × UoB SALS</p>
+          <a class="buy big" data-passes href="https://www.tickettailor.com/" target="_blank" rel="noopener">Get passes</a>
           <p class="when">5 March 2027, Leicester</p>
           <p class="flashes">Flashing lights ahead. <button type="button" data-skip>Skip intro</button></p>
         </div>
       </div>
       <h2 class="line carved">Court is adjourned</h2>
       <h2 class="carved">Toronto, sold&nbsp;out. Montreal, sold&nbsp;out. Leicester, you’re&nbsp;next.</h2>
-      <h2 class="carved">Law school by&nbsp;day. The club by&nbsp;night. Two law societies, one dance&nbsp;floor.</h2>
+      <h2 class="carved">Law school by&nbsp;day. The club by&nbsp;night. Three law societies, one dance&nbsp;floor.</h2>
       <div class="inside" data-layer="inside">
         <h2 class="carved">Off the Record ’27, Canadian Law Night</h2>
         <p class="date">Friday 5 March 2027</p>
         <p class="about">The club night for law students</p>
         <p>Leicester’s turn, after three sold-out nights in Toronto and Montreal.</p>
-        <a class="buy big" data-passes href="https://www.fatsoma.com/" target="_blank" rel="noopener">Get passes</a>
+        <a class="buy big" data-passes href="https://www.tickettailor.com/" target="_blank" rel="noopener">Get passes</a>
       </div>
     </div>
   </section>
@@ -64,10 +64,11 @@
   <section class="versus act" aria-labelledby="versus-title">
     <h2 id="versus-title">Pick your side</h2>
     <div class="split" role="group" aria-labelledby="versus-title">
-      <button type="button" class="b" data-side="Birmingham CDLS" aria-pressed="false"><i class="flip"><img class="gavel" src="./gavel-blue.webp" width="1100" height="660" alt="" loading="lazy" decoding="async"></i><span class="team"><img src="./crests/birmingham-m.webp" width="512" height="512" alt="" loading="lazy" decoding="async"><strong>Birmingham<br>CDLS</strong></span></button>
       <button type="button" class="a" data-side="Leicester CLS" aria-pressed="false"><img class="gavel" src="./gavel-white.webp" width="1100" height="660" alt="" loading="lazy" decoding="async"><span class="team"><img src="./crests/leicester-cls-m.webp" width="512" height="512" alt="" loading="lazy" decoding="async"><strong>Leicester<br>CLS</strong></span></button>
+      <button type="button" class="b" data-side="Birmingham CDNS" aria-pressed="false"><img class="gavel" src="./gavel-blue.webp" width="1100" height="660" alt="" loading="lazy" decoding="async"><span class="team"><img src="./crests/birmingham-m.webp" width="512" height="512" alt="" loading="lazy" decoding="async"><strong>Birmingham<br>CDNS</strong></span></button>
+      <button type="button" class="c" data-side="UoB SALS" aria-pressed="false"><img class="gavel" src="./gavel-white.webp" width="1100" height="660" alt="" loading="lazy" decoding="async"><span class="team"><img src="./crests/uob-sals-m.webp" width="512" height="512" alt="" loading="lazy" decoding="async"><strong>UoB<br>SALS</strong></span></button>
     </div>
-    <div class="verdict"><p aria-live="polite" data-verdict>Tap a gavel. Your side goes on your ticket.</p><button type="button" class="buy big" data-share hidden>Call out the group chat</button></div>
+    <div class="verdict"><p aria-live="polite" data-verdict>Tap a gavel. Your side goes on your ticket.</p><button type="button" class="buy big" data-back hidden>Get my story card</button><button type="button" class="tables" data-share hidden>Call out the group chat</button></div>
   </section>
 
   <section class="plan act" aria-labelledby="plan-title">
@@ -83,6 +84,17 @@
     </div>
     <p class="note" aria-live="polite" data-note>Tap a spot to step inside.</p>
     <p class="concept">Concept only. The real room and layout may be different. <span data-venue></span>.</p>
+  </section>
+
+  <section class="files act" aria-labelledby="files-title">
+    <h2 id="files-title">Case files</h2>
+    <p>Tap a black bar to peel it back. New answers land here first.</p>
+    <dl>
+      <div><dt id="f1">Where is it?</dt><dd><span data-file="venue"></span><button type="button" class="tape" aria-label="Reveal the answer" aria-describedby="f1"></button></dd></div>
+      <div><dt id="f2">What do I wear?</dt><dd><span data-file="dress"></span><button type="button" class="tape" aria-label="Reveal the answer" aria-describedby="f2"></button></dd></div>
+      <div><dt id="f3">When’s last entry?</dt><dd><span data-file="entry"></span><button type="button" class="tape" aria-label="Reveal the answer" aria-describedby="f3"></button></dd></div>
+      <div><dt id="f4">Who’s on the decks?</dt><dd><span data-file="djs"></span><button type="button" class="tape" aria-label="Reveal the answer" aria-describedby="f4"></button></dd></div>
+    </dl>
   </section>
 
   <section class="night act" aria-labelledby="night-title">
@@ -112,6 +124,25 @@
     <p data-dress>Dress code drops with the passes.</p>
   </section>
 
+  <section class="brum act" aria-labelledby="brum-title">
+    <h2 id="brum-title">Getting in from Brum</h2>
+    <div class="route"><b>Birmingham<br>New Street</b><p><span>About an hour by train</span><i></i></p><b>Leicester<br>station</b></div>
+    <h3>Trains stop long before the night does. Sort your way home first.</h3>
+    <ul>
+      <li><strong>Split a ride</strong><span>Fill a taxi or Uber and share the fare. Book it before you go out.</span></li>
+      <li><strong>Stay over</strong><span>Share a room in Leicester. It’s a Friday, so book early.</span></li>
+      <li><strong>Morning train</strong><span>Stay up, get breakfast, catch one of the first trains back.</span></li>
+    </ul>
+    <div class="go"><button class="tables" type="button" data-share>Round up your squad</button><a class="tables" data-squad="cdns" target="_blank" rel="noopener" hidden>Join the CDNS squad</a><a class="tables" data-squad="sals" target="_blank" rel="noopener" hidden>Join the SALS squad</a><a class="tables" href="https://www.nationalrail.co.uk/" target="_blank" rel="noopener">Check train times</a></div>
+  </section>
+
+  <section class="drops act" aria-labelledby="drops-title">
+    <h2 id="drops-title">Three pass drops</h2>
+    <p>When a drop sells out, the price goes up.</p>
+    <ol data-drops></ol>
+    <a class="buy big" data-passes href="https://www.tickettailor.com/" target="_blank" rel="noopener">Get passes</a>
+  </section>
+
   <section class="last" aria-label="Get your pass">
     <div class="ticket" tabindex="0" role="button" aria-label="Souvenir ticket: Off the Record ’27, Canadian Law Night, Friday 5 March 2027, Leicester. Press Enter to flip it.">
       <div class="card">
@@ -122,8 +153,8 @@
         </div>
         <div class="face back">
           <img src="./title.svg" width="985" height="387" alt="" draggable="false">
-          <div class="pair"><img src="./crests/leicester-cls-m.webp" width="512" height="512" alt="" loading="lazy" draggable="false">×<img src="./crests/birmingham-m.webp" width="512" height="512" alt="" loading="lazy" draggable="false"></div>
-          <p>Leicester CLS × Birmingham CDLS</p>
+          <div class="pair"><img src="./crests/leicester-cls-m.webp" width="512" height="512" alt="" loading="lazy" draggable="false">×<img src="./crests/birmingham-m.webp" width="512" height="512" alt="" loading="lazy" draggable="false">×<img src="./crests/uob-sals-m.webp" width="512" height="512" alt="" loading="lazy" draggable="false"></div>
+          <p>Leicester CLS × Birmingham CDNS × UoB SALS</p>
           <img class="aps" src="./apsara-logo.svg" width="312" height="150" alt="" draggable="false">
         </div>
       </div>
@@ -131,15 +162,16 @@
     <form class="sign" data-sign>
       <label for="holder">Put your name on it</label>
       <div><input id="holder" name="holder" type="text" maxlength="20" autocomplete="given-name" autocapitalize="words" enterkeyhint="done" placeholder="Your name"><button type="submit" class="tables">Save for your story</button></div>
-      <p class="hint" aria-live="polite" data-hint>A souvenir to post. Your real pass is on Fatsoma.</p>
+      <p class="hint" aria-live="polite" data-hint>A souvenir to post. Your real pass is on Ticket Tailor.</p>
     </form>
-    <div class="go"><a class="buy big" data-passes href="https://www.fatsoma.com/" target="_blank" rel="noopener">Get passes</a><button class="tables" type="button" data-share>Send to the group chat</button><a class="tables" data-tables target="_blank" rel="noopener" hidden>Table inquiry</a></div>
+    <div class="go"><a class="buy big" data-passes href="https://www.tickettailor.com/" target="_blank" rel="noopener">Get passes</a><button class="tables" type="button" data-share>Send to the group chat</button><a class="tables" data-tables target="_blank" rel="noopener" hidden>Table inquiry</a></div>
   </section>
 </main>
 
 <dialog class="send" aria-labelledby="send-title">
   <h2 id="send-title">Send it to the chat</h2>
   <a class="buy big" data-to="imessage">iMessage</a>
+  <a class="buy big" data-to="whatsapp" target="_blank" rel="noopener">WhatsApp</a>
   <button type="button" class="buy big" data-to="snapchat">Snapchat</button>
   <button type="button" class="buy big" data-to="instagram">Instagram</button>
   <button type="button" class="tables" data-to="copy">Copy the link</button>
@@ -154,7 +186,7 @@
     <summary>Privacy</summary>
     <p>No cookies, no tracking, no ads. We don’t collect anything about you on this site.</p>
     <p>The name you put on the ticket is never sent to us. It’s gone when you leave or refresh the page. The side you pick stays in this tab until you close it.</p>
-    <p>Passes are sold on Fatsoma. When you go there, their terms and privacy policy apply. Snapchat, Instagram and your messages only open if you tap them.</p>
+    <p>Passes are sold on Ticket Tailor. When you go there, their terms and privacy policy apply. WhatsApp, Snapchat, Instagram and your messages only open if you tap them.</p>
     <p>The company that hosts this site may keep basic visit records, such as IP addresses, to keep it secure.</p>
     <p data-contact hidden>Questions? <a></a></p>
   </details>
